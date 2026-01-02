@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rayna BeautyPro</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script>
+    // Initialize EmailJS
+    (function(){
+      emailjs.init("70LD0SU1WTP2HVU9j"); // <-- Your Public Key
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="logo">
+      <div class="logo-icon">R</div>
+      <div class="logo-text">RAYNA<br>BEAUTYPRO</div>
+    </div>
+    <div class="makeup-icons">
+      <div class="icon-float">💄</div>
+      <div class="icon-float">✨</div>
+      <div class="icon-float">💋</div>
+      <div class="icon-float">🌸</div>
+      <div class="icon-float">💅</div>
+    </div>
+    <div class="floating-elements">
+      <div class="circle"></div>
+      <div class="circle"></div>
+      <div class="circle"></div>
+    </div>
+    <div class="hero-content">
+      <h1>RAYNA BEAUTYPRO</h1>
+      <p class="tagline">Where Beauty Meets Artistry</p>
+      <a href="#services" class="cta-button">DISCOVER YOUR GLOW</a>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services" id="services">
+    <h2>Our Services</h2>
+    <div class="service-grid">
+      <div class="service-card">
+        <div class="service-icon">👰</div>
+        <h3>Bridal Makeup</h3>
+        <p>Your special day deserves perfection. We create timeless, camera-ready looks that last from the first kiss to the last dance.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">✨</div>
+        <h3>Special Events</h3>
+        <p>From glam to photoshoots, we'll craft the perfect look that turns heads and captures hearts.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">💄</div>
+        <h3>Personalized service</h3>
+        <p>Every face is unique. We take time to understand your style, preferences, and the look you want to achieve.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / Booking Section -->
+  <section class="contact" id="contact">
+    <div class="contact-content">
+      <h2>Get In Touch</h2>
+      <p class="contact-intro">Ready to transform your look? Let's create magic</p>
+
+      <!-- Contact Info -->
+      <div class="contact-item">
+        <div class="contact-icon">✉️</div>
+        <h3>Email</h3>
+        <p><a href="mailto:raynabeautypro@gmail.com">raynabeautypro@gmail.com</a></p>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">📍</div>
+        <h3>Location</h3>
+        <p>London</p>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">📷</div>
+        <h3>Instagram</h3>
+        <p><a href="https://www.instagram.com/Rayna_beautypro/" target="_blank">@Rayna_beautypro</a></p>
+      </div>
+
+      <!-- Booking Form -->
+      <form id="bookingForm" class="booking-form">
+        <h3>Book an Appointment</h3>
+        <input type="text" id="name" name="name" placeholder="Full Name" required>
+        <input type="email" id="email" name="email" placeholder="Your Email" required>
+        <label>Appointment Date</label>
+        <input type="date" id="date" name="date" required>
+        <label>Appointment Time</label>
+        <input type="time" id="time" name="time" required>
+        <textarea id="message" name="message" placeholder="Extra message (optional)"></textarea>
+        <button type="submit">Confirm Booking</button>
+      </form>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
